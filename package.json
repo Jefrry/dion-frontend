@@ -1,0 +1,32 @@
+{
+  "name": "dion-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "check": "biome check .",
+    "check:fix": "biome check --write .",
+    "dev": "nuxt dev",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "lint": "biome lint .",
+    "lint:fix": "biome lint --write .",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "@primeuix/themes": "^1.2.5",
+    "@primevue/nuxt-module": "^4.4.1",
+    "nuxt": "^3.17.7",
+    "primeicons": "^7.0.0",
+    "primevue": "^4.4.1",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.14",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.1.3"
+  },
+  "packageManager": "pnpm@10.28.2"
+}
