@@ -35,14 +35,15 @@ useSeoMeta({
 
 <style scoped>
 .page {
-  min-height: 100vh;
+  min-height: calc(100vh - var(--app-header-height));
+  min-height: calc(100svh - var(--app-header-height));
   display: grid;
   place-items: center;
   padding: 32px;
   background:
-    linear-gradient(135deg, rgba(22, 163, 74, 0.12), transparent 34%),
-    linear-gradient(315deg, rgba(14, 165, 233, 0.14), transparent 42%),
-    #f8fafc;
+    linear-gradient(135deg, var(--app-bg-accent-a), transparent 34%),
+    linear-gradient(315deg, var(--app-bg-accent-b), transparent 42%),
+    var(--app-bg);
 }
 
 .hero {
@@ -55,7 +56,7 @@ useSeoMeta({
 
 h1 {
   margin: 0;
-  color: #0f172a;
+  color: var(--app-text);
   font-size: 40px;
   font-weight: 700;
   letter-spacing: 0;
@@ -65,7 +66,7 @@ h1 {
 p {
   max-width: 560px;
   margin: 0 0 24px;
-  color: #475569;
+  color: var(--app-text-muted);
   font-size: 18px;
   line-height: 1.6;
 }

@@ -1,3 +1,7 @@
 <template>
-  <NuxtPage />
+  <div class="app-shell">
+    <AppHeader />
+
+    <NuxtPage />
+  </div>
 </template>
